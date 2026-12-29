@@ -74,6 +74,7 @@ jobs:
             dist/KakaoAuto.exe
             installer_out/KakaoAuto-Setup.exe
           if-no-files-found: error
+          retention-days: 7
 
       - name: Attach to GitHub Release (on tag)
         if: github.ref_type == 'tag'
